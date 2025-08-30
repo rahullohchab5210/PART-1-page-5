@@ -1,0 +1,130 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    padding: 0;
+    margin: 0;
+    list-style-type: none;
+    text-decoration: none;
+    box-sizing: border-box;
+}
+.container{
+    max-width: 1140px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 12px;
+    padding-right: 12px;
+}
+.row{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    padding-left: -12px;
+    padding-right: -12px;
+}
+/*
+.col-6{
+    width: 50%;
+    padding-left: 12px;
+    padding-right: 12px;
+}
+*/    
+.col-12{
+    width: 100%;
+    padding-left: 12px;
+    padding-right: 12px;
+}
+.flex{
+    display: flex;
+    align-items: center;
+}
+.heading,
+.paragraph{
+    padding-bottom: 35px;
+}
+.heading{
+    padding-top: 35px;
+    font-size: 40px;
+}
+.svg-box{
+    max-width: 70px;
+    padding-top: 22px;
+    padding-bottom: 22px;
+    padding-left: 19px;
+    padding-right: 19px;
+    background-color: #B6D7FF;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;  
+}
+.svg-box,
+.heading-2{
+    padding-bottom: 20px;
+} 
+.heading-2,
+.paragraph-2{
+    padding-top: 20px;
+}
+.heading,
+.text,
+.heading-2{
+    font-weight: 700;
+}
+.text{
+    font-size: 14px;
+    color: #FC724D;
+}
+.paragraph,
+.paragraph-2{
+    font-weight: 400;
+    font-size: 14px;
+    color: #737373;
+}
+.card-1{
+ max-width: 237px;
+background: #FFFFFF;
+box-shadow: 0px 13px 19px rgba(0, 0, 0, 0.07);
+padding: 35px 40px;
+}
+.min-100-vh{
+    min-height: 100vh;
+}
+.items-center{
+    display: flex;
+    align-items: center;
+    justify-content: center; 
+}
+.w-100{
+    width: 100%;
+}
+.gap-24{
+   gap: 24px;
+}
+.flex-2{
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+}
+.font-family{
+      font-family: "Montserrat", sans-serif;
+}
+@media(min-width:576px) {
+    .col-sm-6 {
+        width: 50%;
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+}
+@media( min-width:786px){
+    .col-md-6 {
+        width: 50%;
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+}
+@media (max-width:576px) {
+    .row-gap-24{
+        row-gap: 24px;
+    }
+}
+ 
